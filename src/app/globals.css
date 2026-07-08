@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+  --purple: #5b2d8e;
+  --purple-dark: #3d1f5c;
+  --purple-light: #7c4dbd;
+  --orange: #f04a25;
+  --orange-light: #ff6b42;
+  --grey: #9ca3af;
+  --grey-dark: #6b7280;
+  --grey-light: #e5e7eb;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-purple: var(--purple);
+  --color-purple-dark: var(--purple-dark);
+  --color-purple-light: var(--purple-light);
+  --color-orange: var(--orange);
+  --color-orange-light: var(--orange-light);
+  --color-grey: var(--grey);
+  --color-grey-dark: var(--grey-dark);
+  --color-grey-light: var(--grey-light);
+  --font-sans: var(--font-montserrat);
+  --font-display: var(--font-notable);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  /* clip (not hidden) so we don't turn <body> into a scroll container and
+     break GSAP ScrollTrigger pinning. */
+  overflow-x: clip;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--purple) 30%, transparent);
+}
+
+/* Hero wordmark sizing (entrance motion is handled by GSAP in Hero.tsx) */
+.hero-wordmark {
+  width: 100%;
+  font-size: clamp(4rem, 16vw, 18rem);
+  line-height: 1;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+/* Fleet showroom: initial off-screen clip (GSAP overrides via inline style) */
+.fleet-hidden {
+  clip-path: polygon(115% 0%, 100% 0%, 100% 100%, 130% 100%);
+}
+
+/* ---------------------------------------------------------------------------
+   Glassmorphism system
+   --------------------------------------------------------------------------- */
+
+/* Frosted glass over LIGHT backgrounds */
+.glass {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, #ffffff 62%, transparent),
+    color-mix(in srgb, #ffffff 42%, transparent)
+  );
+  backdrop-filter: blur(26px) saturate(160%) brightness(1.04);
+  -webkit-backdrop-filter: blur(26px) saturate(160%) brightness(1.04);
+  border: 1px solid color-mix(in srgb, #ffffff 70%, transparent);
+  box-shadow:
+    0 10px 40px -12px color-mix(in srgb, var(--purple-dark) 35%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+/* Frosted glass over PURPLE / dark backgrounds */
+.glass-dark {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, #ffffff 15%, transparent),
+    color-mix(in srgb, #ffffff 5%, transparent)
+  );
+  backdrop-filter: blur(32px) saturate(150%) brightness(1.08);
+  -webkit-backdrop-filter: blur(32px) saturate(150%) brightness(1.08);
+  border: 1px solid color-mix(in srgb, #ffffff 22%, transparent);
+  box-shadow:
+    0 24px 60px -24px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Opaque-ish glass for forms / panels that need legibility */
+.glass-strong {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, #ffffff 86%, transparent),
+    color-mix(in srgb, #ffffff 72%, transparent)
+  );
+  backdrop-filter: blur(36px) saturate(170%) brightness(1.03);
+  -webkit-backdrop-filter: blur(36px) saturate(170%) brightness(1.03);
+  border: 1px solid color-mix(in srgb, #ffffff 75%, transparent);
+  box-shadow:
+    0 24px 60px -20px color-mix(in srgb, var(--purple-dark) 40%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+/* Frosted micro-texture overlay (opt-in). Add to a positioned, rounded element;
+   its ::after inherits the radius and paints a faint grain like real frosted
+   glass. Pair with a backdrop-blur surface. */
+.frost-noise::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0.22;
+  mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------------------------------------------------------------------------
+   Background helpers
+   --------------------------------------------------------------------------- */
+
+/* Deep immersive purple mesh (for dark sections) */
+.bg-mesh-purple {
+  background-color: var(--purple-dark);
+  background-image:
+    radial-gradient(60% 55% at 15% 12%, color-mix(in srgb, var(--purple-light) 65%, transparent) 0%, transparent 60%),
+    radial-gradient(50% 50% at 88% 20%, color-mix(in srgb, var(--purple) 70%, transparent) 0%, transparent 55%),
+    radial-gradient(70% 60% at 75% 95%, color-mix(in srgb, #1c0f2e 90%, transparent) 0%, transparent 60%);
+}
+
+/* Soft purple bloom on a white section */
+.bg-bloom-light {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(45% 45% at 85% 8%, color-mix(in srgb, var(--purple-light) 22%, transparent) 0%, transparent 70%),
+    radial-gradient(40% 40% at 5% 90%, color-mix(in srgb, var(--purple) 12%, transparent) 0%, transparent 70%);
+}
+
+/* Faint grid texture */
+.bg-grid {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--purple) 6%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--purple) 6%, transparent) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Faint dot texture (for dark sections) */
+.bg-dots {
+  background-image: radial-gradient(color-mix(in srgb, #ffffff 12%, transparent) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* ---------------------------------------------------------------------------
+   Lenis smooth scroll (recommended base styles)
+   --------------------------------------------------------------------------- */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
