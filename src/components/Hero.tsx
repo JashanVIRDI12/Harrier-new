@@ -234,7 +234,7 @@ export default function Hero() {
           <h1
             ref={headlineRef}
             id="main-content"
-            className="max-w-xl font-sans text-[clamp(2rem,4.5vw,3.5rem)] font-normal leading-[1.15] text-white"
+            className="max-w-xl font-sans text-[clamp(2rem,4.5vw,3.5rem)] font-normal leading-[1.15] text-white [overflow-wrap:break-word] [word-break:normal] hyphens-none"
           >
             Crafting the
             <br />

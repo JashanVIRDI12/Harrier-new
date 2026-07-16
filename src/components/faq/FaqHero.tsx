@@ -73,7 +73,7 @@ export default function FaqHero() {
 
         <h1
           ref={titleRef}
-          className="max-w-3xl font-sans text-[clamp(2.4rem,6vw,4.5rem)] font-semibold leading-[1.02] tracking-tight text-white"
+          className="max-w-3xl font-sans text-[clamp(2.4rem,6vw,4.5rem)] font-semibold leading-[1.02] tracking-tight text-white [overflow-wrap:break-word] [word-break:normal] hyphens-none"
         >
           Questions, answered
         </h1>

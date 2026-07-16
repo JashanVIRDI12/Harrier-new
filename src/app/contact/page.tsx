@@ -55,7 +55,7 @@ export default function ContactPage() {
                 <span className="h-px w-8 bg-orange-light/70" />
                 Reach us
               </span>
-              <h2 className="mt-4 font-sans text-[clamp(1.8rem,3.6vw,2.75rem)] font-semibold leading-tight tracking-tight text-white">
+              <h2 className="mt-4 font-sans text-[clamp(1.8rem,3.6vw,2.75rem)] font-semibold leading-tight tracking-tight text-white [overflow-wrap:break-word] [word-break:normal] hyphens-none">
                 Real people, any hour
               </h2>
             </div>

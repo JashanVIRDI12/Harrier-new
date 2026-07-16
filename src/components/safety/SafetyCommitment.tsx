@@ -53,7 +53,7 @@ export default function SafetyCommitment() {
           <Reveal
             as="h2"
             delay={0.05}
-            className="mt-4 font-sans text-[clamp(1.8rem,3.6vw,2.75rem)] font-semibold leading-[1.12] tracking-tight text-foreground"
+            className="mt-4 font-sans text-[clamp(1.8rem,3.6vw,2.75rem)] font-semibold leading-[1.12] tracking-tight text-foreground [overflow-wrap:break-word] [word-break:normal] hyphens-none"
           >
             Freight only matters if it arrives whole
           </Reveal>

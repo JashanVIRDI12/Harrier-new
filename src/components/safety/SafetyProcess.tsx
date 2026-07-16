@@ -89,7 +89,7 @@ export default function SafetyProcess() {
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-orange-light">
             On every load
           </p>
-          <h2 className="mt-4 font-sans text-[clamp(1.8rem,3.6vw,2.75rem)] font-semibold leading-tight tracking-tight text-white">
+          <h2 className="mt-4 font-sans text-[clamp(1.8rem,3.6vw,2.75rem)] font-semibold leading-tight tracking-tight text-white [overflow-wrap:break-word] [word-break:normal] hyphens-none">
             Five checkpoints between pickup and delivery
           </h2>
         </Reveal>

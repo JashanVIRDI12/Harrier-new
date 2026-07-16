@@ -42,7 +42,7 @@ export default function AboutPage() {
         />
         <div className="relative z-10 mx-auto max-w-6xl px-5 py-24 md:px-10 md:py-32">
           <div className="max-w-xl">
-            <h2 className="font-sans text-[clamp(1.9rem,4vw,3rem)] font-semibold leading-tight tracking-tight text-white">
+            <h2 className="font-sans text-[clamp(1.9rem,4vw,3rem)] font-semibold leading-tight tracking-tight text-white [overflow-wrap:break-word] [word-break:normal] hyphens-none">
               Ship with a carrier that keeps its word
             </h2>
             <p className="mt-4 max-w-md text-base leading-relaxed text-white/75 md:text-lg">

@@ -86,7 +86,7 @@ export default function Stats() {
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-orange-light">
             By the numbers
           </p>
-          <h2 className="mt-3 font-sans text-[clamp(1.9rem,4vw,3rem)] font-semibold leading-tight tracking-tight text-white">
+          <h2 className="mt-3 font-sans text-[clamp(1.9rem,4vw,3rem)] font-semibold leading-tight tracking-tight text-white [overflow-wrap:break-word] [word-break:normal] hyphens-none">
             Proof, not promises
           </h2>
           <p className="mt-3 max-w-lg text-base leading-relaxed text-white/70">

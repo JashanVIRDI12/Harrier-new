@@ -53,7 +53,7 @@ export default function ServicesDifferentiators() {
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-orange-light">
             Why shippers pick Harrier
           </p>
-          <h2 className="mt-4 font-sans text-[clamp(1.9rem,4vw,3rem)] font-semibold leading-tight tracking-tight text-white">
+          <h2 className="mt-4 font-sans text-[clamp(1.9rem,4vw,3rem)] font-semibold leading-tight tracking-tight text-white [overflow-wrap:break-word] [word-break:normal] hyphens-none">
             The difference is in the details
           </h2>
         </Reveal>

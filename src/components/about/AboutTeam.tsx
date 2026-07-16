@@ -49,7 +49,7 @@ export default function AboutTeam() {
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-purple">
               The people
             </p>
-            <h2 className="mt-4 font-sans text-[clamp(1.9rem,4.4vw,3.25rem)] font-semibold leading-tight tracking-tight text-foreground">
+            <h2 className="mt-4 font-sans text-[clamp(1.9rem,4.4vw,3.25rem)] font-semibold leading-tight tracking-tight text-foreground [overflow-wrap:break-word] [word-break:normal] hyphens-none">
               Behind every mile
             </h2>
           </div>
