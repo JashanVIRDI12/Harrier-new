@@ -36,7 +36,7 @@ export default function ServicesHero() {
       gsap.set(".svc-hero-rise", { y: 28 });
 
       const build = () => {
-        const split = SplitText.create(title, { type: "chars", mask: "chars" });
+        const split = SplitText.create(title, { type: "words,chars", mask: "chars", wordsClass: "inline-block" });
         gsap.set(title, { autoAlpha: 1 });
 
         gsap

@@ -52,8 +52,9 @@ export default function Hero() {
         if (!wordmark || !headline) return;
 
         const wordSplit = SplitText.create(wordmark, {
-          type: "chars",
+          type: "words,chars",
           mask: "chars",
+          wordsClass: "inline-block",
         });
         const headSplit = SplitText.create(headline, {
           type: "lines",
