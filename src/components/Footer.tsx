@@ -61,11 +61,11 @@ export default function Footer() {
           <ul className="mt-4 flex flex-col gap-3 text-sm text-white/65">
             <li className="flex items-start gap-2.5">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-purple-light" />
-              2200 Logistics Way, Mississauga, ON
+              305 Healey Rd, Bolton, ON L7E 5C1, Canada
             </li>
             <li className="flex items-center gap-2.5">
               <Phone className="h-4 w-4 shrink-0 text-purple-light" />
-              1-800-555-0147
+              +1 647-548-9784
             </li>
             <li className="flex items-center gap-2.5">
               <Mail className="h-4 w-4 shrink-0 text-purple-light" />
