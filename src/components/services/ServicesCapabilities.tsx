@@ -33,7 +33,7 @@ export default function ServicesCapabilities() {
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-purple">
               Everything under one bill of lading
             </p>
-            <h2 className="mt-4 font-sans text-[clamp(1.9rem,4vw,3rem)] font-semibold leading-tight tracking-tight text-foreground">
+            <h2 className="mt-4 font-sans text-[clamp(1.9rem,4vw,3rem)] font-semibold leading-tight tracking-tight text-foreground [overflow-wrap:break-word] [word-break:normal] hyphens-none">
               Mix and match, or hand us the whole chain
             </h2>
           </Reveal>

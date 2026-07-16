@@ -27,7 +27,7 @@ export default function PageHeader({
             <span className="text-white/80">{crumb}</span>
           </nav>
 
-          <h1 className="font-sans text-[clamp(2.25rem,5vw,4rem)] font-semibold leading-[1.05] tracking-tight text-white">
+          <h1 className="font-sans text-[clamp(2.25rem,5vw,4rem)] font-semibold leading-[1.05] tracking-tight text-white [overflow-wrap:break-word] [word-break:normal] hyphens-none">
             {title}
           </h1>
 

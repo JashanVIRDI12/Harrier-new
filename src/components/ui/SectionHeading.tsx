@@ -45,7 +45,7 @@ export default function SectionHeading({
       ) : null}
 
       <h2
-        className={`font-sans text-[clamp(1.9rem,4vw,3.25rem)] font-semibold leading-[1.1] tracking-tight ${
+        className={`font-sans text-[clamp(1.9rem,4vw,3.25rem)] font-semibold leading-[1.1] tracking-tight [overflow-wrap:break-word] [word-break:normal] hyphens-none ${
           isDark ? "text-white" : "text-foreground"
         }`}
       >

@@ -50,7 +50,7 @@ export default function ServicesEquipment() {
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-purple">
             The equipment
           </p>
-          <h2 className="mt-4 font-sans text-[clamp(1.9rem,4vw,3rem)] font-semibold leading-tight tracking-tight text-foreground">
+          <h2 className="mt-4 font-sans text-[clamp(1.9rem,4vw,3rem)] font-semibold leading-tight tracking-tight text-foreground [overflow-wrap:break-word] [word-break:normal] hyphens-none">
             The right trailer for the job
           </h2>
           <p className="mt-4 max-w-lg text-base leading-relaxed text-grey-dark md:text-lg">

@@ -84,7 +84,7 @@ export default function About() {
         <div>
           <h2
             ref={headlineRef}
-            className="font-sans text-[clamp(1.9rem,4vw,3.25rem)] font-semibold leading-[1.12] tracking-tight text-foreground"
+            className="font-sans text-[clamp(1.9rem,4vw,3.25rem)] font-semibold leading-[1.12] tracking-tight text-foreground [overflow-wrap:break-word] [word-break:normal] hyphens-none"
           >
             We keep Canada moving,
             <br />

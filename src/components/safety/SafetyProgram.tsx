@@ -45,7 +45,7 @@ export default function SafetyProgram() {
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-purple">
               The drivers
             </p>
-            <h2 className="mt-4 font-sans text-[clamp(1.8rem,3.6vw,2.75rem)] font-semibold leading-tight tracking-tight text-foreground">
+            <h2 className="mt-4 font-sans text-[clamp(1.8rem,3.6vw,2.75rem)] font-semibold leading-tight tracking-tight text-foreground [overflow-wrap:break-word] [word-break:normal] hyphens-none">
               Safe roads start with the right people
             </h2>
           </Reveal>

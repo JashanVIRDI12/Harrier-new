@@ -20,7 +20,7 @@ export default function SafetyStats() {
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-orange-light">
             The record
           </p>
-          <h2 className="mt-3 font-sans text-[clamp(1.8rem,3.6vw,2.6rem)] font-semibold leading-tight tracking-tight text-white">
+          <h2 className="mt-3 font-sans text-[clamp(1.8rem,3.6vw,2.6rem)] font-semibold leading-tight tracking-tight text-white [overflow-wrap:break-word] [word-break:normal] hyphens-none">
             Numbers a regulator would like
           </h2>
         </Reveal>

@@ -93,7 +93,7 @@ export default function AboutValues() {
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-orange-light">
             What we stand for
           </p>
-          <h2 className="mt-4 font-sans text-[clamp(1.9rem,4.4vw,3.25rem)] font-semibold leading-tight tracking-tight text-white">
+          <h2 className="mt-4 font-sans text-[clamp(1.9rem,4.4vw,3.25rem)] font-semibold leading-tight tracking-tight text-white [overflow-wrap:break-word] [word-break:normal] hyphens-none">
             Four rules we don&apos;t bend
           </h2>
         </Reveal>

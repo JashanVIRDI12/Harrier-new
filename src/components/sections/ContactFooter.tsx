@@ -46,7 +46,7 @@ export default function ContactFooter() {
               <span className="h-px w-8 bg-purple-light/70" />
               Careers
             </span>
-            <h2 className="mt-4 font-sans text-[clamp(1.9rem,4vw,3.25rem)] font-semibold leading-[1.1] tracking-tight text-white">
+            <h2 className="mt-4 font-sans text-[clamp(1.9rem,4vw,3.25rem)] font-semibold leading-[1.1] tracking-tight text-white [overflow-wrap:break-word] [word-break:normal] hyphens-none">
               Drive with Harrier
             </h2>
             <p className="mt-5 max-w-md text-base leading-relaxed text-white/70 md:text-lg">

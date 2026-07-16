@@ -14,7 +14,7 @@ export default function SafetyCertifications() {
     <section className="bg-bloom-light relative overflow-hidden py-16 md:py-24">
       <div className="mx-auto max-w-6xl px-5 text-center md:px-10">
         <Reveal className="mx-auto max-w-2xl">
-          <h2 className="font-sans text-[clamp(1.6rem,3.2vw,2.4rem)] font-semibold tracking-tight text-foreground">
+          <h2 className="font-sans text-[clamp(1.6rem,3.2vw,2.4rem)] font-semibold tracking-tight text-foreground [overflow-wrap:break-word] [word-break:normal] hyphens-none">
             Certified, audited, accountable
           </h2>
           <p className="mt-4 text-base leading-relaxed text-grey-dark">
