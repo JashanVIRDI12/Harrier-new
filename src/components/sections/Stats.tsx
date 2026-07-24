@@ -4,6 +4,7 @@ import { Route, Clock, Truck, Map } from "lucide-react";
 import AnimatedNumber from "@/components/ui/AnimatedNumber";
 import MeterBar from "@/components/ui/MeterBar";
 import Reveal from "@/components/ui/Reveal";
+import { images } from "@/lib/images";
 
 /** Realistic tinted glass tile: see-through frost + light edge + float shadow. */
 function GlassTile({
@@ -65,7 +66,7 @@ export default function Stats() {
     <section id="stats" className="relative overflow-hidden py-16 md:py-24">
       {/* Image background + overlays */}
       <Image
-        src="/truck-highway.png"
+        src={images.highwayMotion}
         alt=""
         fill
         sizes="100vw"
@@ -137,7 +138,7 @@ export default function Stats() {
           />
           <MiniStat
             icon={Truck}
-            value={500}
+            value={100}
             suffix="+"
             decimals={0}
             label="power units in service"

@@ -14,6 +14,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
+import { images } from "@/lib/images";
 
 type Value = {
   icon: LucideIcon;
@@ -28,28 +29,28 @@ const values: Value[] = [
     icon: HeartHandshake,
     title: "Keep your word",
     body: "A promise on a load is a promise, not a target. If we quoted it, we hit it, or you hear about it first.",
-    image: "/truck-port.png",
+    image: images.handshake,
     points: ["Rate locked at quote", "On-time, or a call before you ask"],
   },
   {
     icon: Gauge,
     title: "Move with urgency",
     body: "Freight doesn't wait, and neither do we. Every hour saved is an hour your customer gets back.",
-    image: "/truck-city.png",
+    image: images.cityNight,
     points: ["Quotes in under an hour", "Dispatch that answers 24/7"],
   },
   {
     icon: Eye,
     title: "Radical transparency",
     body: "You should never have to chase us for an update. Live tracking and honest answers come standard.",
-    image: "/truck-snow.png",
+    image: images.safetyInspection,
     points: ["Live GPS on every load", "Proactive status, no surprises"],
   },
   {
     icon: Users,
     title: "Look after our people",
     body: "Good drivers stay when they're respected. Our culture on the road is our biggest advantage off it.",
-    image: "/truck-desert.png",
+    image: images.team,
     points: ["Top-of-market pay", "Modern, well-maintained equipment"],
   },
 ];

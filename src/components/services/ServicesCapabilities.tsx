@@ -6,7 +6,6 @@ const tags = [
   "Dedicated capacity",
   "Drop trailer",
   "Reefer",
-  "Flatbed & step",
   "Bonded lanes",
   "Cross-dock",
   "Pick & pack",

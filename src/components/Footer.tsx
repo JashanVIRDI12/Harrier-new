@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Globe, AtSign, Share2, Mail, Phone, MapPin } from "lucide-react";
 import { navLinks } from "./nav-links";
 
@@ -7,9 +8,15 @@ export default function Footer() {
     <footer className="bg-mesh-purple relative overflow-hidden border-t border-white/10 text-white">
       <div className="relative z-10 mx-auto grid max-w-6xl grid-cols-2 gap-10 px-5 py-14 md:grid-cols-4 md:px-10">
         <div className="col-span-2 md:col-span-1">
-          <p className="font-display text-2xl uppercase tracking-wide text-white">
-            Harrier
-          </p>
+          <Link href="/" aria-label="Harrier Transport — home">
+            <Image
+              src="/logo.png"
+              alt="Harrier Transport"
+              width={1559}
+              height={352}
+              className="h-8 w-auto"
+            />
+          </Link>
           <p className="mt-3 max-w-xs text-sm text-white/55">
             Crafting the future of Canadian transport, one dependable shipment
             at a time.
@@ -62,6 +69,10 @@ export default function Footer() {
             <li className="flex items-start gap-2.5">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-purple-light" />
               305 Healey Rd, Bolton, ON L7E 5C1, Canada
+            </li>
+            <li className="flex items-start gap-2.5">
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-purple-light" />
+              5450 61 Ave SE, Calgary, AB T2C 5T1, Canada
             </li>
             <li className="flex items-center gap-2.5">
               <Phone className="h-4 w-4 shrink-0 text-purple-light" />

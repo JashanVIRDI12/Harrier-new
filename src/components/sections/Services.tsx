@@ -15,6 +15,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
+import { images } from "@/lib/images";
 
 type Service = {
   icon: LucideIcon;
@@ -29,42 +30,42 @@ const services: Service[] = [
     icon: Truck,
     title: "Full Truckload",
     body: "Dedicated trailers moving your freight direct, coast to coast, with zero rehandling.",
-    image: "/truck-highway.png",
+    image: images.highwayMotion,
     specs: ["Dedicated", "Team available", "Drop trailer"],
   },
   {
     icon: Layers,
     title: "Less-Than-Truckload",
     body: "Pay only for the space you use, with consolidated lanes across Canada.",
-    image: "/truck-city.png",
+    image: images.cityNight,
     specs: ["Consolidated", "Pallet-level", "Daily lanes"],
   },
   {
     icon: Snowflake,
     title: "Temperature-Controlled",
     body: "Reefer capacity from −25 °C to ambient, monitored every kilometre of the trip.",
-    image: "/truck-snow.png",
+    image: images.coldChain,
     specs: ["−25 to +25 °C", "Multi-temp", "Live monitoring"],
   },
   {
     icon: Waypoints,
     title: "Cross-Border CA · US",
     body: "Bonded, customs-ready lanes with same-day clearance support both directions.",
-    image: "/truck-port.png",
+    image: images.borderCrossing,
     specs: ["Bonded", "PARS / PAPS", "Same-day clearance"],
   },
   {
     icon: Warehouse,
     title: "Warehousing & Distribution",
     body: "Flexible storage, cross-docking and pick-and-pack near every major hub.",
-    image: "/truck-forest.png",
+    image: images.warehouseInterior,
     specs: ["Cross-dock", "Pick & pack", "Near hubs"],
   },
   {
     icon: MapPin,
     title: "Final-Mile Delivery",
     body: "White-glove drop-offs that make the last stop the best impression.",
-    image: "/truck-desert.png",
+    image: images.handshake,
     specs: ["White-glove", "Appointment", "Proof of delivery"],
   },
 ];

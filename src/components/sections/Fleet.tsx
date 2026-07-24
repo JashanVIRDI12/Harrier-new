@@ -9,7 +9,6 @@ import {
   Truck,
   Container,
   ThermometerSnowflake,
-  Forklift,
   Users,
   ChevronDown,
   type LucideIcon,
@@ -17,6 +16,7 @@ import {
 import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal from "@/components/ui/Reveal";
 import { scrollToY } from "@/lib/smooth-scroll";
+import { images } from "@/lib/images";
 
 type FleetItem = {
   icon: LucideIcon;
@@ -31,44 +31,38 @@ const fleet: FleetItem[] = [
     icon: Truck,
     title: "Tractor Units",
     subtitle: "Freightliner & Volvo sleepers",
-    specs: ["450 hp", "ELD-equipped", "APU idle-reduction"],
-    image: "/truck-forest.png",
+    specs: ["505 hp", "ELD-equipped", "APU idle-reduction"],
+    image: images.truckDetail,
   },
   {
     icon: Container,
     title: "Dry Vans",
     subtitle: "53′ air-ride trailers",
     specs: ["53 ft", "45,000 lb", "Roll & swing doors"],
-    image: "/truck-city.png",
+    // Dock / dry freight — not the reefer shot
+    image: images.dockNight,
   },
   {
     icon: ThermometerSnowflake,
     title: "Refrigerated",
     subtitle: "Multi-temp reefers",
     specs: ["−25 to +25 °C", "2-zone", "Live temp telematics"],
-    image: "/truck-snow.png",
-  },
-  {
-    icon: Forklift,
-    title: "Flatbed & Step",
-    subtitle: "Open-deck specialists",
-    specs: ["48–53 ft", "Tarps & coil racks", "48,000 lb"],
-    image: "/truck-desert.png",
+    image: images.coldChain,
   },
   {
     icon: Users,
     title: "Team Drivers",
     subtitle: "Coast-to-coast expedited",
-    specs: ["2 drivers", "1,100 km / day", "Sealed & tracked"],
-    image: "/truck-bridge.jpeg",
+    specs: ["2 drivers", "2,000 km / day", "Sealed & tracked"],
+    image: images.borderFlags,
   },
 ];
 
 // Slanted leading edge: hidden = parked off-screen right, shown = full frame.
 const CLIP_HIDDEN = "polygon(115% 0%, 100% 0%, 100% 100%, 130% 100%)";
 const CLIP_SHOWN = "polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)";
-// Scroll distance (in vh) the user travels per unit transition.
-const PER_UNIT_VH = 150;
+// Scroll distance (in vh) per unit — higher = slower photo changes.
+const PER_UNIT_VH = 900;
 
 export default function Fleet() {
   const [active, setActive] = useState(0);
@@ -120,14 +114,10 @@ export default function Fleet() {
               start: "top top",
               end: () => `+=${segments * PER_UNIT_VH}vh`,
               pin: true,
-              scrub: 0.7,
+              // Higher scrub = more lag behind the scrollbar = gentler transitions
+              scrub: 2.5,
               invalidateOnRefresh: true,
-              snap: {
-                snapTo: 1 / segments,
-                duration: { min: 0.15, max: 0.4 },
-                ease: "power1.inOut",
-                delay: 0.05,
-              },
+              // No snap — snap was making slides jump and feel too fast
               onUpdate: (self) => {
                 if (progressRef.current) {
                   gsap.set(progressRef.current, { scaleX: self.progress });
@@ -147,43 +137,39 @@ export default function Fleet() {
             const prevParts =
               slides[i - 1].querySelectorAll(".fleet-reveal");
 
+            // Longer relative durations = transitions occupy more of each scroll segment
             tl
-              // outgoing unit's content drifts up & fades (exit effect)
               .to(
                 prevParts,
-                { y: -40, autoAlpha: 0, duration: 0.35, ease: "power2.in" },
+                { y: -40, autoAlpha: 0, duration: 0.55, ease: "power2.in" },
                 base + 0.05,
               )
-              // incoming unit wipes across on the slanted edge
               .to(
                 slide,
-                { clipPath: CLIP_SHOWN, duration: 0.55, ease: "power2.inOut" },
-                base + 0.15,
+                { clipPath: CLIP_SHOWN, duration: 0.85, ease: "power2.inOut" },
+                base + 0.12,
               )
-              // Ken Burns settle on the new photo
               .fromTo(
                 img,
                 { scale: 1.2 },
-                { scale: 1, duration: 0.7, ease: "power2.out" },
-                base + 0.15,
+                { scale: 1, duration: 0.95, ease: "power2.out" },
+                base + 0.12,
               )
-              // giant numeral slides in
               .to(
                 num,
-                { autoAlpha: 1, xPercent: 0, duration: 0.5, ease: "power3.out" },
-                base + 0.3,
+                { autoAlpha: 1, xPercent: 0, duration: 0.7, ease: "power3.out" },
+                base + 0.28,
               )
-              // incoming content rises in (entrance effect)
               .to(
                 parts,
                 {
                   autoAlpha: 1,
                   y: 0,
-                  duration: 0.4,
+                  duration: 0.65,
                   ease: "power3.out",
-                  stagger: 0.06,
+                  stagger: 0.08,
                 },
-                base + 0.35,
+                base + 0.32,
               );
           });
         },

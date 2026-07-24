@@ -7,6 +7,7 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { SplitText } from "gsap/SplitText";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { images } from "@/lib/images";
 
 export default function ContactHero() {
   const rootRef = useRef<HTMLElement>(null);
@@ -69,7 +70,7 @@ export default function ContactHero() {
       <div className="absolute inset-0 overflow-hidden">
         <div ref={bgRef} className="absolute inset-[-8%] will-change-transform">
           <Image
-            src="/truck-port.png"
+            src={images.warehouseLoading}
             alt=""
             fill
             preload

@@ -9,6 +9,7 @@ import AboutTeam from "@/components/about/AboutTeam";
 import Stats from "@/components/sections/Stats";
 import Testimonials from "@/components/sections/Testimonials";
 import Footer from "@/components/Footer";
+import { images } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "About | Harrier Transport",
@@ -30,7 +31,7 @@ export default function AboutPage() {
       {/* CTA band */}
       <section className="relative overflow-hidden">
         <Image
-          src="/truck-bridge.jpeg"
+          src={images.highwaySunset}
           alt=""
           fill
           sizes="100vw"

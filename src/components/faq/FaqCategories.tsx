@@ -15,7 +15,7 @@ const categories: Category[] = [
     items: [
       {
         q: "Where does Harrier deliver?",
-        a: "All 13 Canadian provinces and territories, plus bonded cross-border lanes into and out of the United States. Seven regional hubs and 40+ recurring lanes keep transit times short and predictable.",
+        a: "All 13 Canadian provinces and territories, plus bonded cross-border lanes into and out of the United States. Six regional hubs and 40+ recurring lanes keep transit times short and predictable.",
       },
       {
         q: "What types of freight do you handle?",

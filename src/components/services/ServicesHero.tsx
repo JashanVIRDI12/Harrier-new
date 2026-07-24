@@ -7,6 +7,7 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { SplitText } from "gsap/SplitText";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { images } from "@/lib/images";
 
 const chips = [
   "Full truckload",
@@ -79,7 +80,7 @@ export default function ServicesHero() {
       <div className="absolute inset-0 overflow-hidden">
         <div ref={bgRef} className="absolute inset-[-8%] will-change-transform">
           <Image
-            src="/truck-highway.png"
+            src={images.highwayMotion}
             alt=""
             fill
             preload

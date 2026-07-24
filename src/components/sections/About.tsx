@@ -9,6 +9,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ShieldCheck, Radio, Leaf } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import GlassCard from "@/components/ui/GlassCard";
+import { images } from "@/lib/images";
 
 const values = [
   {
@@ -126,7 +127,7 @@ export default function About() {
         <div className="relative mx-auto w-full max-w-md">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-2xl shadow-purple-dark/20">
             <Image
-              src="/truck-rockies.png"
+              src={images.mountainConvoy}
               alt="Harrier Transport truck on a highway through the Canadian Rockies"
               fill
               sizes="(max-width: 768px) 90vw, 42vw"

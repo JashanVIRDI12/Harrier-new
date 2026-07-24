@@ -14,8 +14,13 @@ export const metadata: Metadata = {
 const manifest = [
   {
     label: "Head office",
-    value: "2200 Logistics Way",
-    detail: "Mississauga, ON",
+    value: "305 Healey Rd",
+    detail: "Bolton, ON L7E 5C1",
+  },
+  {
+    label: "Calgary yard",
+    value: "5450 61 Ave SE",
+    detail: "Calgary, AB T2C 5T1",
   },
   {
     label: "Office hours",

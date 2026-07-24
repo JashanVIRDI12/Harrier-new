@@ -6,9 +6,14 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "convert-images": "node scripts/convert-images.mjs",
+    "optimize-brand": "node scripts/optimize-brand.mjs",
+    "package:cpanel": "node scripts/package-cpanel.mjs",
+    "build:cpanel": "npm run optimize-brand && next build && npm run package:cpanel"
   },
   "dependencies": {
+    "@emailjs/browser": "^4.4.1",
     "@gsap/react": "^2.1.2",
     "clsx": "^2.1.1",
     "cobe": "^0.6.3",
@@ -18,6 +23,7 @@
     "next": "16.2.9",
     "react": "19.2.4",
     "react-dom": "19.2.4",
+    "sonner": "^2.0.7",
     "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {
@@ -27,6 +33,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.9",
+    "sharp": "^0.35.3",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

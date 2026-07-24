@@ -7,11 +7,12 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { SplitText } from "gsap/SplitText";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { images } from "@/lib/images";
 
 const chips = [
   "Est. 2009",
   "Coast to coast",
-  "500+ power units",
+  "100+ power units",
   "13 provinces & territories",
 ];
 
@@ -78,7 +79,7 @@ export default function AboutHero() {
       <div className="absolute inset-0 overflow-hidden">
         <div ref={bgRef} className="absolute inset-[-8%] will-change-transform">
           <Image
-            src="/truck-rockies.png"
+            src={images.mountainConvoy}
             alt=""
             fill
             preload

@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import MagneticLink from "@/components/ui/MagneticLink";
+import { images } from "@/lib/images";
 
 type Service = {
   icon: LucideIcon;
@@ -32,7 +33,7 @@ const services: Service[] = [
     icon: Truck,
     title: "Full Truckload",
     body: "A dedicated trailer that leaves with your freight and doesn't stop until it arrives. No rehandling, no shared decks, no surprises.",
-    image: "/truck-highway.png",
+    image: images.highwayMotion,
     bestFor: ["Time-critical freight", "High-volume lanes", "No-touch shipments"],
     specs: ["Dedicated", "Team available", "Drop trailer"],
   },
@@ -40,7 +41,7 @@ const services: Service[] = [
     icon: Layers,
     title: "Less-Than-Truckload",
     body: "Pay only for the space you use. We consolidate your pallets onto daily lanes across the country and keep the per-unit cost down.",
-    image: "/truck-city.png",
+    image: images.cityNight,
     bestFor: ["Pallet-level shipments", "Cost-sensitive freight", "Regional top-ups"],
     specs: ["Consolidated", "Pallet-level", "Daily lanes"],
   },
@@ -48,7 +49,7 @@ const services: Service[] = [
     icon: Snowflake,
     title: "Temperature-Controlled",
     body: "Multi-temp reefers running anywhere from −25 °C to ambient, with two-zone capability and a live temperature trace on every trip.",
-    image: "/truck-snow.png",
+    image: images.coldChain,
     bestFor: ["Food & beverage", "Pharma & healthcare", "Two-temp loads"],
     specs: ["−25 to +25 °C", "Multi-temp", "Live monitoring"],
   },
@@ -56,7 +57,7 @@ const services: Service[] = [
     icon: Waypoints,
     title: "Cross-Border CA · US",
     body: "Bonded, customs-ready lanes in both directions with PARS and PAPS support and same-day clearance help, so freight never sits at the line.",
-    image: "/truck-port.png",
+    image: images.borderCrossing,
     bestFor: ["US importers & exporters", "Just-in-time supply", "Bonded moves"],
     specs: ["Bonded", "PARS / PAPS", "Same-day clearance"],
   },
@@ -64,7 +65,7 @@ const services: Service[] = [
     icon: Warehouse,
     title: "Warehousing & Distribution",
     body: "Flexible storage, cross-docking and pick-and-pack near every major hub, so your inventory sits close to the customers who need it.",
-    image: "/truck-forest.png",
+    image: images.warehouseInterior,
     bestFor: ["Overflow inventory", "Cross-dock programs", "Kitting & fulfilment"],
     specs: ["Cross-dock", "Pick & pack", "Near hubs"],
   },
@@ -72,7 +73,7 @@ const services: Service[] = [
     icon: MapPin,
     title: "Final-Mile Delivery",
     body: "White-glove drop-offs that make the last stop the best impression, with appointment scheduling and proof of delivery on every door.",
-    image: "/truck-desert.png",
+    image: images.handshake,
     bestFor: ["Retail & residential", "Heavy or bulky goods", "Appointment deliveries"],
     specs: ["White-glove", "Appointment", "Proof of delivery"],
   },

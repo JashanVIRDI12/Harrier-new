@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Reveal from "@/components/ui/Reveal";
+import { images } from "@/lib/images";
 
 type Member = {
   name: string;
@@ -13,28 +14,28 @@ const team: Member[] = [
   {
     name: "Ravi Sandhu",
     role: "Founder & CEO",
-    photo: "https://randomuser.me/api/portraits/men/32.jpg",
+    photo: images.heroFleet,
     since: "Since 2009",
     blurb: "Drove the first truck. Still reads the on-time report every morning.",
   },
   {
     name: "Marie Tremblay",
     role: "Chief Operating Officer",
-    photo: "https://randomuser.me/api/portraits/women/44.jpg",
+    photo: images.dockNight,
     since: "Since 2012",
-    blurb: "Turns seven hubs and hundreds of trucks into one smooth machine.",
+    blurb: "Turns six hubs and 100+ trucks into one smooth machine.",
   },
   {
     name: "Dave Okonkwo",
     role: "VP, Safety & Compliance",
-    photo: "https://randomuser.me/api/portraits/men/75.jpg",
+    photo: images.safetyInspection,
     since: "Since 2014",
     blurb: "Keeps our CSA scores low and everyone home safe at night.",
   },
   {
     name: "Lena Fischer",
     role: "Head of Dispatch",
-    photo: "https://randomuser.me/api/portraits/women/68.jpg",
+    photo: images.handshake,
     since: "Since 2016",
     blurb: "The calm voice on the radio when a lane gets complicated.",
   },
@@ -57,6 +58,20 @@ export default function AboutTeam() {
             A carrier is only as good as the people running it. Ours have spent
             careers earning the trust our customers place in us.
           </p>
+        </Reveal>
+
+        <Reveal className="relative mt-12 h-56 overflow-hidden rounded-3xl md:h-72">
+          <Image
+            src={images.team}
+            alt="The Harrier Transport team standing in front of the fleet"
+            fill
+            sizes="(max-width: 768px) 92vw, 72rem"
+            className="object-cover object-center"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-linear-to-t from-purple-dark/50 via-transparent to-transparent"
+          />
         </Reveal>
 
         <Reveal

@@ -1,7 +1,6 @@
 import {
   Container,
   ThermometerSnowflake,
-  Forklift,
   Truck,
   Check,
   type LucideIcon,
@@ -29,16 +28,10 @@ const equipment: Equipment[] = [
     specs: ["−25 to +25 °C", "Two-zone capable", "Live temp trace"],
   },
   {
-    icon: Forklift,
-    title: "Flatbed & Step",
-    subtitle: "Open-deck specialists",
-    specs: ["48 to 53 ft", "Tarps & coil racks", "48,000 lb payload"],
-  },
-  {
     icon: Truck,
     title: "Power Units",
     subtitle: "Volvo & Freightliner",
-    specs: ["450 hp", "ELD-equipped", "APU idle-reduction"],
+    specs: ["505 hp", "ELD-equipped", "APU idle-reduction"],
   },
 ];
 
@@ -62,7 +55,7 @@ export default function ServicesEquipment() {
         <Reveal
           stagger={0.08}
           y={32}
-          className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4"
+          className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
         >
           {equipment.map((item) => (
             <div

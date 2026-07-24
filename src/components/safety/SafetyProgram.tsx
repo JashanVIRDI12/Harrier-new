@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Reveal from "@/components/ui/Reveal";
+import { images } from "@/lib/images";
 
 const steps = [
   {
@@ -27,8 +28,8 @@ export default function SafetyProgram() {
         {/* Image */}
         <div className="relative h-[320px] overflow-hidden rounded-[2rem] shadow-2xl shadow-purple-dark/20 md:h-[520px]">
           <Image
-            src="/truck-bridge.jpeg"
-            alt="A Harrier Transport truck crossing a bridge at golden hour"
+            src={images.borderFlags}
+            alt="A Harrier Transport truck at a cross-border checkpoint"
             fill
             sizes="(max-width: 768px) 92vw, 46vw"
             className="object-cover"

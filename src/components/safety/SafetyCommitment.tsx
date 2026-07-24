@@ -6,6 +6,7 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Reveal from "@/components/ui/Reveal";
+import { images } from "@/lib/images";
 
 export default function SafetyCommitment() {
   const rootRef = useRef<HTMLElement>(null);
@@ -93,8 +94,8 @@ export default function SafetyCommitment() {
         <div className="relative order-first h-[320px] overflow-hidden rounded-[2rem] shadow-2xl shadow-purple-dark/20 md:order-none md:h-[520px]">
           <div ref={imgRef} className="absolute inset-[-14%] will-change-transform">
             <Image
-              src="/truck-forest.png"
-              alt="A Harrier Transport truck on a foggy forest highway"
+              src={images.safetyInspection}
+              alt="A Harrier Transport driver performing a safety inspection"
               fill
               sizes="(max-width: 768px) 92vw, 46vw"
               className="object-cover"

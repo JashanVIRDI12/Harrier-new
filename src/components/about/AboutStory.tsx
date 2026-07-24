@@ -6,6 +6,7 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Reveal from "@/components/ui/Reveal";
+import { images } from "@/lib/images";
 
 export default function AboutStory() {
   const rootRef = useRef<HTMLElement>(null);
@@ -46,8 +47,8 @@ export default function AboutStory() {
         <div className="relative order-1 h-[320px] overflow-hidden rounded-[2rem] shadow-2xl shadow-purple-dark/20 md:order-none md:h-[520px]">
           <div ref={imgRef} className="absolute inset-[-14%] will-change-transform">
             <Image
-              src="/truck-forest.png"
-              alt="A Harrier Transport truck on a misty forest highway"
+              src={images.mountainConvoy}
+              alt="Harrier Transport trucks on a mountain highway"
               fill
               sizes="(max-width: 768px) 92vw, 46vw"
               className="object-cover"
@@ -90,7 +91,7 @@ export default function AboutStory() {
             delay={0.15}
             className="mt-4 max-w-lg text-base leading-relaxed text-grey-dark md:text-lg"
           >
-            Today we run seven regional hubs and hundreds of power units, yet the
+            Today we run six regional hubs and 100+ power units, yet the
             promise hasn&apos;t changed: real people, modern equipment, and a
             straight answer whenever you call.
           </Reveal>

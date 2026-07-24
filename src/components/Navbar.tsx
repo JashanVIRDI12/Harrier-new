@@ -15,24 +15,27 @@ import MobileMenu from "./ui/MobileMenu";
 export default function Navbar() {
   const pathname = usePathname();
   const isHome = pathname === "/";
-  const [show, setShow] = useState(!isHome);
+  const [pastHero, setPastHero] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [menuPath, setMenuPath] = useState(pathname);
+
+  // Close mobile menu when the route changes (including back/forward).
+  if (menuPath !== pathname) {
+    setMenuPath(pathname);
+    setMenuOpen(false);
+  }
+
+  const show = !isHome || pastHero;
 
   useEffect(() => {
-    if (!isHome) {
-      setShow(true);
-      return;
-    }
-    const onScroll = () => setShow(window.scrollY > window.innerHeight * 0.8);
+    if (!isHome) return;
+
+    const onScroll = () =>
+      setPastHero(window.scrollY > window.innerHeight * 0.8);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, [isHome]);
-
-  // Close the mobile menu on any route change (covers back/forward nav too).
-  useEffect(() => {
-    setMenuOpen(false);
-  }, [pathname]);
 
   return (
     <>

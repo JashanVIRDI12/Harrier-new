@@ -7,6 +7,7 @@ import Reveal from "@/components/ui/Reveal";
 import ContactForm from "@/components/ui/ContactForm";
 import Footer from "@/components/Footer";
 import { scrollToId } from "@/lib/smooth-scroll";
+import { images } from "@/lib/images";
 
 const perks = [
   "Top-of-market pay",
@@ -29,7 +30,7 @@ export default function ContactFooter() {
           className="pointer-events-none absolute inset-x-0 top-0 z-0 h-[65%]"
         >
           <Image
-            src="/truck-port.png"
+            src={images.dockNight}
             alt=""
             fill
             sizes="100vw"

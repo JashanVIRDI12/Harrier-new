@@ -7,13 +7,12 @@ import { Globe } from "@/components/ui/globe";
 import { scrollToId } from "@/lib/smooth-scroll";
 
 const hubs = [
-  "Vancouver",
   "Calgary",
   "Winnipeg",
   "Toronto",
-  "Ottawa",
   "Montréal",
-  "Halifax",
+  "Moncton, New Brunswick",
+  "Truro",
 ];
 
 // Purple-brand globe centred on North America, with Canadian hubs (orange
@@ -33,13 +32,12 @@ const globeConfig: COBEOptions = {
   markerColor: [251 / 255, 100 / 255, 21 / 255],
   glowColor: [0.45, 0.28, 0.62],
   markers: [
-    { location: [49.2827, -123.1207], size: 0.06 }, // Vancouver
     { location: [51.0447, -114.0719], size: 0.06 }, // Calgary
     { location: [49.8951, -97.1384], size: 0.05 }, // Winnipeg
     { location: [43.6532, -79.3832], size: 0.1 }, // Toronto
-    { location: [45.4215, -75.6972], size: 0.06 }, // Ottawa
     { location: [45.5019, -73.5674], size: 0.09 }, // Montréal
-    { location: [44.6488, -63.5752], size: 0.06 }, // Halifax
+    { location: [46.0878, -64.7782], size: 0.06 }, // Moncton, NB
+    { location: [45.3647, -63.2792], size: 0.06 }, // Truro, NS
     { location: [41.8781, -87.6298], size: 0.05 }, // Chicago
     { location: [42.3314, -83.0458], size: 0.05 }, // Detroit
     { location: [40.7128, -74.006], size: 0.06 }, // New York
@@ -58,7 +56,7 @@ export default function Network() {
           <SectionHeading
             tone="dark"
             title="One network, sea to sea to sea"
-            description="Seven regional hubs and 40+ recurring lanes keep freight flowing between every major Canadian market, and across the US border."
+            description="Six regional hubs and 40+ recurring lanes keep freight flowing between every major Canadian market, and across the US border."
           />
 
           <Reveal stagger={0.06} className="mt-6 grid grid-cols-2 gap-2.5">
@@ -73,7 +71,7 @@ export default function Network() {
           <div className="mt-7 flex flex-wrap gap-x-8 gap-y-4 border-t border-white/10 pt-6">
             <div>
               <p className="font-sans text-3xl font-semibold tracking-tight text-white">
-                7
+                6
               </p>
               <p className="mt-0.5 text-xs text-white/55">regional hubs</p>
             </div>

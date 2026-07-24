@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { images } from "@/lib/images";
 import { useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
@@ -171,7 +172,7 @@ export default function Hero() {
             className="absolute inset-[-6%] will-change-transform"
           >
             <Image
-              src="/heroimgnew.png"
+              src={images.heroFleet}
               alt=""
               fill
               preload

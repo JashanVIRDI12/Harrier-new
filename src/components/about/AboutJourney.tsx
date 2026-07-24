@@ -24,13 +24,13 @@ const milestones = [
   },
   {
     year: "2019",
-    title: "Five hundred strong",
-    body: "Our 500th power unit joined the fleet, all ELD-equipped and telematics-tracked.",
+    title: "One hundred strong",
+    body: "Our 100th power unit joined the fleet, all ELD-equipped and telematics-tracked.",
   },
   {
     year: "2022",
     title: "Sea to sea to sea",
-    body: "Seven regional hubs came online, connecting every major Canadian market.",
+    body: "Six regional hubs came online, connecting every major Canadian market.",
   },
   {
     year: "Today",
