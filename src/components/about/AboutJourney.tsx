@@ -5,12 +5,13 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Reveal from "@/components/ui/Reveal";
+import { founderNames } from "@/lib/founders";
 
 const milestones = [
   {
     year: "2009",
     title: "The first mile",
-    body: "Founded in Ontario with a single tractor, a leased trailer, and a lot of nerve.",
+    body: `${founderNames} founded Harrier in Ontario with a single tractor, a leased trailer, and a lot of nerve.`,
   },
   {
     year: "2013",

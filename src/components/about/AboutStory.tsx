@@ -6,6 +6,7 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Reveal from "@/components/ui/Reveal";
+import { founderNames, founders } from "@/lib/founders";
 import { images } from "@/lib/images";
 
 export default function AboutStory() {
@@ -81,10 +82,10 @@ export default function AboutStory() {
             delay={0.1}
             className="mt-6 max-w-lg text-base leading-relaxed text-grey-dark md:text-lg"
           >
-            Harrier Transport started in 2009 with a single tractor, a leased
-            trailer, and a stubborn belief that freight should be simple and
-            honest. One reliable delivery led to another, and word travelled
-            faster than we did.
+            {founderNames} started Harrier Transport in 2009 with a single
+            tractor, a leased trailer, and a stubborn belief that freight should
+            be simple and honest. One reliable delivery led to another, and word
+            travelled faster than we did.
           </Reveal>
           <Reveal
             as="p"
@@ -101,12 +102,15 @@ export default function AboutStory() {
             className="mt-8 border-l-2 border-orange pl-5"
           >
             <p className="font-sans text-lg font-medium leading-snug text-foreground md:text-xl">
-              &ldquo;We&apos;d rather turn down a load than break a promise on
-              one.&rdquo;
+              We&apos;d rather turn down a load than break a promise on one.
             </p>
-            <p className="mt-2 text-sm text-grey-dark">
-              Ravi Sandhu, Founder &amp; CEO
-            </p>
+            <ul className="mt-3 space-y-1 text-sm text-grey-dark">
+              {Object.values(founders).map(({ name, role }) => (
+                <li key={name}>
+                  <span className="font-semibold text-foreground">{name}</span>, {role}
+                </li>
+              ))}
+            </ul>
           </Reveal>
         </div>
       </div>

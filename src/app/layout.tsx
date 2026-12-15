@@ -21,6 +21,14 @@ const notable = Notable({
   preload: true,
 });
 
+const shareImage = {
+  url: "/harrier-transport-share.jpg",
+  type: "image/jpeg",
+  width: 1200,
+  height: 630,
+  alt: "Harrier Transport logo",
+};
+
 export const metadata: Metadata = {
   title: "Harrier Transport — Crafting the Future of Canadian Transport",
   description:
@@ -29,12 +37,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://harriertransport.ca"),
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "48x48" },
-      { url: "/icon.png", type: "image/png", sizes: "192x192" },
-      { url: "/icon-512.png", type: "image/png", sizes: "512x512" },
+      { url: "/favicon.ico?v=2", type: "image/x-icon", sizes: "16x16 32x32 48x48" },
+      { url: "/favicon-32.png", type: "image/png", sizes: "32x32" },
     ],
-    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
-    shortcut: ["/favicon.ico"],
+    apple: [{ url: "/apple-touch-icon.png?v=2", type: "image/png", sizes: "180x180" }],
   },
   openGraph: {
     title: "Harrier Transport — Crafting the Future of Canadian Transport",
@@ -43,21 +49,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_CA",
     siteName: "Harrier Transport",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Harrier Transport",
-      },
-    ],
+    images: [shareImage],
   },
   twitter: {
     card: "summary_large_image",
     title: "Harrier Transport — Crafting the Future of Canadian Transport",
     description:
       "Canadian freight and logistics delivering reliable, coast-to-coast transport solutions.",
-    images: ["/og-image.png"],
+    images: [shareImage],
   },
 };
 

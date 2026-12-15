@@ -77,16 +77,12 @@ export default function SafetyCommitment() {
           </Reveal>
 
           <Reveal
+            as="p"
             delay={0.2}
-            className="mt-8 border-l-2 border-orange pl-5"
+            className="mt-8 border-l-2 border-orange pl-5 font-sans text-lg font-medium leading-snug text-foreground md:text-xl"
           >
-            <p className="font-sans text-lg font-medium leading-snug text-foreground md:text-xl">
-              &ldquo;We would rather run a load late than run it unsafe. That
-              call is never close.&rdquo;
-            </p>
-            <p className="mt-2 text-sm text-grey-dark">
-              Dave Okonkwo, VP Safety &amp; Compliance
-            </p>
+            We would rather run a load late than run it unsafe. That call is
+            never close.
           </Reveal>
         </div>
 

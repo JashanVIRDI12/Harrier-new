@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  turbopack: {
+    root: __dirname,
+  },
   // Static HTML/CSS/JS for cPanel (Apache) hosting — no Node server required.
   output: "export",
   // Emit /about/index.html so Apache directory indexes work cleanly.

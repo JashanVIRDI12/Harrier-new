@@ -5,6 +5,7 @@ import { useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { Plus } from "lucide-react";
+import { founderNames } from "@/lib/founders";
 
 type QA = { q: string; a: string };
 type Category = { name: string; items: QA[] };
@@ -23,7 +24,7 @@ const categories: Category[] = [
       },
       {
         q: "How long have you been operating?",
-        a: "Since 2009. We started with a single truck and grew into a coast-to-coast carrier by keeping the same promise on every load.",
+        a: `Since 2009, when ${founderNames} started Harrier Transport with a single truck. We grew into a coast-to-coast carrier by keeping the same promise on every load.`,
       },
     ],
   },

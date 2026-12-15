@@ -10,28 +10,24 @@ export default function manifest(): MetadataRoute.Manifest {
       "Canadian freight and logistics delivering reliable, coast-to-coast transport solutions.",
     start_url: "/",
     display: "standalone",
-    background_color: "#3d1f5c",
+    background_color: "#f9f5ff",
     theme_color: "#5b2d8e",
     icons: [
       {
-        src: "/favicon.ico",
-        sizes: "48x48",
-        type: "image/x-icon",
-      },
-      {
-        src: "/icon.png",
+        src: "/icon.png?v=2",
         sizes: "192x192",
         type: "image/png",
       },
       {
-        src: "/icon-512.png",
+        src: "/icon-512.png?v=2",
         sizes: "512x512",
         type: "image/png",
       },
       {
-        src: "/apple-touch-icon.png",
-        sizes: "180x180",
+        src: "/icon-512-maskable.png",
+        sizes: "512x512",
         type: "image/png",
+        purpose: "maskable",
       },
     ],
   };

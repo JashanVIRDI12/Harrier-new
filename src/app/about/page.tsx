@@ -9,12 +9,12 @@ import AboutTeam from "@/components/about/AboutTeam";
 import Stats from "@/components/sections/Stats";
 import Testimonials from "@/components/sections/Testimonials";
 import Footer from "@/components/Footer";
+import { founderNames } from "@/lib/founders";
 import { images } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "About | Harrier Transport",
-  description:
-    "The story, journey, values and people behind Harrier Transport, a Canadian freight and logistics company delivering coast-to-coast since 2009.",
+  description: `Learn how ${founderNames} founded Harrier Transport in 2009 and grew it into a coast-to-coast Canadian freight and logistics company.`,
 };
 
 export default function AboutPage() {

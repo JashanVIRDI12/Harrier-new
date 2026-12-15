@@ -9,6 +9,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ShieldCheck, Radio, Leaf } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import GlassCard from "@/components/ui/GlassCard";
+import { founderNames } from "@/lib/founders";
 import { images } from "@/lib/images";
 
 const values = [
@@ -97,9 +98,9 @@ export default function About() {
             delay={0.1}
             className="mt-6 max-w-lg text-base leading-relaxed text-grey-dark md:text-lg"
           >
-            Founded in Ontario in 2009, Harrier Transport has grown into a
-            coast-to-coast carrier trusted by shippers who can&apos;t afford
-            surprises. We pair seasoned drivers with modern equipment and
+            {founderNames} founded Harrier Transport in Ontario in 2009. Today,
+            we&apos;re a coast-to-coast carrier trusted by shippers who can&apos;t
+            afford surprises. We pair seasoned drivers with modern equipment and
             transparent tracking, so your freight arrives exactly when you were
             promised.
           </Reveal>
